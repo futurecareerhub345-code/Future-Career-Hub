@@ -802,3 +802,71 @@ body {
     }
 
 }
+
+
+/* MOBILE ONLY - CHANGE APPLICATION SECTION ORDER */
+
+@media (max-width: 768px) {
+
+    .application-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    /* Application Form First */
+    .application-form-wrapper {
+        order: 1;
+    }
+
+    /* Application Overview Below Form */
+    .application-sidebar {
+        order: 2;
+    }
+
+}
+
+/* MOBILE ONLY - SUBMIT BUTTON SIZE */
+
+@media (max-width: 768px) {
+
+    .application-submit-button {
+        width: 85%;
+        min-height: 45px;
+        margin: 0 auto;
+        font-size: 13px;
+        gap: 8px;
+        border-radius: 30px;
+    }
+
+    .submit-icon {
+        font-size: 17px;
+    }
+
+    .submit-arrow {
+        font-size: 17px;
+    }
+
+}
+
+/* MOBILE ONLY - SUBMIT BUTTON */
+@media (max-width: 768px) {
+
+    .application-submit-button {
+        min-height: 45px;
+        font-size: 13px;
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .submit-icon,
+    .submit-arrow {
+        font-size: 17px;
+    }
+
+}
+
+/* HIDE APPLY NOW BUTTON ON APPLICATION PAGE */
+
+.apply-navbar .apply-nav-button {
+    display: none;
+}
