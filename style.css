@@ -1193,3 +1193,27 @@ a{
         font-size: 14px;
     }
 }
+
+/* Hide Learn More only on Mobile */
+@media (max-width: 768px) {
+    .hero .learn-btn {
+        display: none;
+    }
+}
+
+/* MOBILE ONLY - NAVBAR APPLY BUTTON */
+@media (max-width: 768px) {
+
+    .nav-apply-btn {
+        padding: 9px 13px;
+        font-size: 12px;
+        border-radius: 25px;
+        white-space: nowrap;
+    }
+
+    .nav-apply-btn i {
+        margin-left: 4px;
+        font-size: 11px;
+    }
+
+}
